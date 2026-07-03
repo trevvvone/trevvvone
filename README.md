@@ -125,13 +125,7 @@ while(!successful){
 
 # 📊 GitHub Analytics
 
-<div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=trevvvone&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trevvvone&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 <br>
 
@@ -142,23 +136,23 @@ while(!successful){
 </div>
 
 
+
+---
+
+
 # 🌌 Beyond Code
+```cpp
+// Crew Interests
 
-<div align="center">
-
-🌌 Astronomy & Space
-
-🕷 Spider-Man
-
-🦇 Batman
-
-📓 Death Note
-
-🪚 Chainsaw Man
-
-☕ Coffee & Curiosity
-
-</div>
+Crew.interests = {
+    "🌌 Astronomy",
+    "🕷 Spider-Man",
+    "🦇 Batman",
+    "🏜 Dune",
+    "📓 Death Note",
+    "🪚 Chainsaw Man",
+    "☕ Coffee"
+};
 
 ```cpp
 if(bug.exists()){
